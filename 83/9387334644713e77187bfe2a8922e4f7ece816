@@ -1,0 +1,83 @@
+CHANGELOG.md
+  s_7295de5a5caaa6::t_8931acf6d9989a 23
+e2e/suites/interactions/security/vuln-db-age.spec.ts
+  s_7295de5a5caaa6::t_fdcff1cc31e0c8 1-142
+e2e/suites/visual/pages/admin-pages.spec.ts
+  s_7295de5a5caaa6::t_fe65f1130a2dae 3-38,40-49,70-72
+src/app/(app)/(admin)/security/__tests__/page.test.tsx
+  s_7295de5a5caaa6::t_a1b33a58937ae2 121,297,329-331,1394-1448
+src/app/(app)/(admin)/security/page.tsx
+  s_7295de5a5caaa6::t_a540bfdc1e575b 66,425-427,532-534
+src/app/(app)/(admin)/security/scans/[id]/page.test.tsx
+  s_7295de5a5caaa6::t_4bd9600ac2cb84 346-422
+src/app/(app)/(admin)/security/scans/[id]/page.tsx
+  s_7295de5a5caaa6::t_2a264c4a9225da 68-75,186-192,599-621,697-719
+src/components/security/__tests__/vuln-db-panel.test.tsx
+  s_7295de5a5caaa6::t_6a1fc3847ae5c5 1-237
+src/components/security/vuln-db-panel.tsx
+  s_7295de5a5caaa6::t_84fe4971f2b876 1-295
+src/lib/__tests__/vuln-db.test.ts
+  s_7295de5a5caaa6::t_cf683f0bbdf49a 1-131
+src/lib/api/__tests__/security.test.ts
+  s_7295de5a5caaa6::t_d0e6549938026c 384-403
+src/lib/api/__tests__/vuln-db.test.ts
+  s_7295de5a5caaa6::t_231fd7f198bfba 1-48
+src/lib/api/security.ts
+  s_7295de5a5caaa6::t_4afec08a9d5741 176-179
+src/lib/api/vuln-db.ts
+  s_7295de5a5caaa6::t_5b4a2a1dbb9a38 1-61
+src/lib/vuln-db.ts
+  s_7295de5a5caaa6::t_4767d3263b3fca 1-136
+src/types/security.ts
+  s_7295de5a5caaa6::t_df54348c08bb5e 79-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "839387334644713e77187bfe2a8922e4f7ece816",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 26,
+        "output_tokens": 4312,
+        "cache_creation_input_tokens": 15029,
+        "cache_read_input_tokens": 1799428
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 26,
+          "output_tokens": 4312,
+          "cache_creation_input_tokens": 15029,
+          "cache_read_input_tokens": 1799428
+        }
+      },
+      "tool_uses": {
+        "agent": 1,
+        "bash": 2,
+        "sendmessage": 1,
+        "skill": 1,
+        "workflow": 1
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 26,
+        "output_tokens": 4312,
+        "cache_creation_input_tokens": 15029,
+        "cache_read_input_tokens": 1799428
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
