@@ -1,0 +1,28 @@
+CHANGELOG.md
+  s_7295de5a5caaa6::t_f509813a292351 27
+src/app/(app)/(protected)/peers/__tests__/page.test.tsx
+  s_7295de5a5caaa6::t_333db76ddbdb48 1-89
+src/app/(app)/(protected)/replication/__tests__/page.test.tsx
+  s_7295de5a5caaa6::t_25fb88c55ca727 163-175
+src/app/(app)/(protected)/replication/_components/peer-failure-signals.tsx
+  s_7295de5a5caaa6::t_407d9fade9983b 1-35
+src/app/(app)/(protected)/replication/page.tsx
+  s_7295de5a5caaa6::t_3ff62a29e7f084 21-22,479,482
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "421ce55b21d3171f8a48cee349512f3aa2719fc5",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
