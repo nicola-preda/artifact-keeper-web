@@ -34,6 +34,20 @@ src/lib/api/proxy-scans.ts
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 463,
+    "ai_accepted": 463,
+    "git_diff_deleted_lines": 6,
+    "git_diff_added_lines": 463,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 463,
+        "ai_accepted": 463
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
