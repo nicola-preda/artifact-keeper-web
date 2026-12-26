@@ -1,0 +1,76 @@
+e2e/suites/interactions/repositories/upstream-limits-settings.spec.ts
+  s_7295de5a5caaa6::t_05e62e6055264e 1-72
+src/lib/api/__tests__/upstream-limits.test.ts
+  s_7295de5a5caaa6::t_37c66e89e168cb 1-73
+src/lib/upstream-limits.ts
+  s_7295de5a5caaa6::t_db5bc4f22c8d8e 1-47
+CHANGELOG.md
+  s_7295de5a5caaa6::t_c0738977841166 13
+src/lib/__tests__/upstream-limits.test.ts
+  s_7295de5a5caaa6::t_234271e9662023 1-49
+src/lib/api/upstream-limits.ts
+  s_7295de5a5caaa6::t_a19f4bbb0c9f2c 1-84
+src/app/(app)/repositories/_components/repo-settings-tab.tsx
+  s_7295de5a5caaa6::t_879f9d9883e974 52,1603-1609
+src/app/(app)/repositories/_components/upstream-limits-settings.test.tsx
+  s_7295de5a5caaa6::t_926dc58ba34c48 1-262
+  s_7295de5a5caaa6::t_b495bb054a9710 263-274
+src/app/(app)/repositories/_components/upstream-limits-settings.tsx
+  s_7295de5a5caaa6::t_07d3ea3107258d 1-284
+src/lib/backend-version.ts
+  s_7295de5a5caaa6::t_6d3d73aad202e0 107-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4a4365a6d7c0ad938a9ea01f2986952488882456",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 898,
+    "ai_accepted": 898,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 898,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 898,
+        "ai_accepted": 898
+      }
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 148,
+        "output_tokens": 51850,
+        "cache_creation_input_tokens": 96357,
+        "cache_read_input_tokens": 18572879
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 148,
+          "output_tokens": 51850,
+          "cache_creation_input_tokens": 96357,
+          "cache_read_input_tokens": 18572879
+        }
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 493,
+    "checkpoints": 2,
+    "span_seconds": 71
+  },
+  "proton_build": "1.7.6-proton.8"
+}
