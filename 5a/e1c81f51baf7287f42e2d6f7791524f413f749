@@ -32,6 +32,20 @@ src/types/index.ts
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 488,
+    "ai_accepted": 488,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 488,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 488,
+        "ai_accepted": 488
+      }
+    }
+  },
   "token_usage": {
     "carried": {
       "total": {
@@ -49,6 +63,11 @@ src/types/index.ts
         }
       }
     }
+  },
+  "activity": {
+    "added_sloc": 389,
+    "checkpoints": 4,
+    "span_seconds": 128
   },
   "proton_build": "1.7.6-proton.8"
 }
