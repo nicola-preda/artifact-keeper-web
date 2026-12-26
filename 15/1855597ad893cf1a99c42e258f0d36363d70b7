@@ -1,0 +1,101 @@
+src/types/index.ts
+  s_7295de5a5caaa6::t_f0cb4bd5cc39fa 480-483,485-490
+src/app/(app)/repositories/_components/repo-detail-content.tsx
+  s_7295de5a5caaa6::t_d9491bc586f979 535-536,1593
+src/app/(app)/repositories/_components/__tests__/docker-tag-list.test.tsx
+  s_7295de5a5caaa6::t_2a7992ad56222d 170-220
+CHANGELOG.md
+  s_7295de5a5caaa6::t_b7d2d6ec59506a 34
+src/app/(app)/repositories/_components/docker-tag-list.tsx
+  s_7295de5a5caaa6::t_5136c4a9bdc823 40
+  s_7295de5a5caaa6::t_5d556023e0b2ab 18,41,86,195
+src/app/(app)/repositories/_lib/docker-grouping.ts
+  s_7295de5a5caaa6::t_a7c5e9e0b263f3 28-29
+  s_7295de5a5caaa6::t_cff7ec1ef872a1 14-16,19-27,30-34
+src/app/(app)/repositories/_components/__tests__/repo-detail-docker-platforms.test.tsx
+  s_7295de5a5caaa6::t_e5c783bf0eba4f 1-142
+src/lib/backend-version.ts
+  s_7295de5a5caaa6::t_4decdaa3a0d7f0 107-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "151855597ad893cf1a99c42e258f0d36363d70b7",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 240,
+    "ai_accepted": 240,
+    "git_diff_deleted_lines": 4,
+    "git_diff_added_lines": 240,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 240,
+        "ai_accepted": 240
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 6,
+        "output_tokens": 1416,
+        "cache_creation_input_tokens": 2191,
+        "cache_read_input_tokens": 990839
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 6,
+          "output_tokens": 1416,
+          "cache_creation_input_tokens": 2191,
+          "cache_read_input_tokens": 990839
+        }
+      },
+      "tool_uses": {
+        "bash": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 498,
+        "output_tokens": 163064,
+        "cache_creation_input_tokens": 541963,
+        "cache_read_input_tokens": 39265890
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 498,
+          "output_tokens": 163064,
+          "cache_creation_input_tokens": 541963,
+          "cache_read_input_tokens": 39265890
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 6,
+        "output_tokens": 1416,
+        "cache_creation_input_tokens": 2191,
+        "cache_read_input_tokens": 990839
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 24,
+    "deleted_sloc": 4,
+    "checkpoints": 4,
+    "span_seconds": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
