@@ -1,0 +1,117 @@
+src/lib/backend-version.ts
+  s_7295de5a5caaa6::t_dec82cfda819be 101-107
+src/lib/api/__tests__/generic-query-params.test.ts
+  s_7295de5a5caaa6::t_15f8d89d244277 1-77
+e2e/suites/interactions/repositories/generic-query-params.spec.ts
+  s_7295de5a5caaa6::t_05cb2181ec4547 1-80
+src/hooks/use-generic-query-forwarding-supported.ts
+  s_7295de5a5caaa6::t_af9235355cf6a4 1-19
+CHANGELOG.md
+  s_7295de5a5caaa6::t_abc44c3de98a62 18
+src/app/(app)/repositories/_components/repo-dialogs.tsx
+  s_7295de5a5caaa6::t_89592d7fafeb91 17,21,93,221-226,395-396,450-451,488-490,754-762
+  s_7295de5a5caaa6::t_48ff00ce4d49d0 921-924
+src/lib/generic-query-params.ts
+  s_7295de5a5caaa6::t_e42488c6273cbc 1-65
+src/lib/api/repositories.ts
+  s_7295de5a5caaa6::t_27f2c7be146f6e 395-401,480-484,518-522,751-764
+src/app/(app)/repositories/_components/mcp-config-fields.tsx
+  s_7295de5a5caaa6::t_595f31ce4906d7 347-348
+  s_7295de5a5caaa6::t_c63f1dc85f6cd6 343-344,359,361-365
+src/types/index.ts
+  s_7295de5a5caaa6::t_75b339a02459ad 122-127,294-298
+src/app/(app)/repositories/_components/repo-settings-tab.tsx
+  s_7295de5a5caaa6::t_0970914d6c41e3 63,1147-1153
+src/lib/__tests__/generic-query-params.test.ts
+  s_7295de5a5caaa6::t_e5dd19c83bfcf8 1-54
+src/app/(app)/repositories/_components/repo-dialogs.test.tsx
+  s_7295de5a5caaa6::t_382fc312ec9c52 27-32,128,2789-2884
+src/app/(app)/repositories/_components/generic-query-params-settings.test.tsx
+  s_7295de5a5caaa6::t_6bfb9831c1ed93 1-219
+  s_7295de5a5caaa6::t_e3f0f75cc35041 220-223
+src/app/(app)/repositories/_components/generic-query-params-settings.tsx
+  s_7295de5a5caaa6::t_d3c14309a236ed 1-164,168,172-173,178-179
+  s_7295de5a5caaa6::t_ee515eaf4b8627 165-167
+  s_7295de5a5caaa6::t_90cec7851058d9 169-171,174-177,180-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7063728544727eb622d6e37902a3777fc8626778",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 907,
+    "ai_accepted": 907,
+    "git_diff_deleted_lines": 5,
+    "git_diff_added_lines": 907,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 907,
+        "ai_accepted": 907
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 12,
+        "output_tokens": 3132,
+        "cache_creation_input_tokens": 5604,
+        "cache_read_input_tokens": 2336326
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 12,
+          "output_tokens": 3132,
+          "cache_creation_input_tokens": 5604,
+          "cache_read_input_tokens": 2336326
+        }
+      },
+      "tool_uses": {
+        "bash": 2
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 110,
+        "output_tokens": 44271,
+        "cache_creation_input_tokens": 363351,
+        "cache_read_input_tokens": 11116071
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 110,
+          "output_tokens": 44271,
+          "cache_creation_input_tokens": 363351,
+          "cache_read_input_tokens": 11116071
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 12,
+        "output_tokens": 3132,
+        "cache_creation_input_tokens": 5604,
+        "cache_read_input_tokens": 2336326
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 399,
+    "checkpoints": 3,
+    "span_seconds": 136
+  },
+  "proton_build": "1.7.6-proton.8"
+}
