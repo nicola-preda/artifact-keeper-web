@@ -1,0 +1,54 @@
+src/app/(app)/repositories/_components/composer-upstream-search-settings.test.tsx
+  s_7295de5a5caaa6::t_c493e5cc09e859 1-188
+e2e/suites/interactions/repositories/composer-upstream-search.spec.ts
+  s_7295de5a5caaa6::t_9524ee4c7c872f 1-74
+src/app/(app)/repositories/_components/composer-upstream-search-settings.tsx
+  s_7295de5a5caaa6::t_d2615a6dd66181 1-123
+src/lib/api/__tests__/composer-upstream-search.test.ts
+  s_7295de5a5caaa6::t_55773010b2bd10 1-62
+CHANGELOG.md
+  s_7295de5a5caaa6::t_acc09844828a67 22
+src/app/(app)/repositories/_components/repo-settings-tab.tsx
+  s_7295de5a5caaa6::t_581237830f2b55 76,1263-1269
+src/lib/api/repositories.ts
+  s_7295de5a5caaa6::t_23938430acfaf4 414-419,683-695
+src/lib/backend-version.ts
+  s_7295de5a5caaa6::t_c54a15bd0e2569 84-90
+src/types/index.ts
+  s_7295de5a5caaa6::t_c32c7f6ed396e8 145-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5ae1c81f51baf7287f42e2d6f7791524f413f749",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 70,
+        "output_tokens": 20224,
+        "cache_creation_input_tokens": 56206,
+        "cache_read_input_tokens": 5991535
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 70,
+          "output_tokens": 20224,
+          "cache_creation_input_tokens": 56206,
+          "cache_read_input_tokens": 5991535
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
